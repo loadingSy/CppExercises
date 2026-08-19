@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\CppExercises.dir/objects.a
+C:\TDM-GCC-64\bin\ar.exe qc CMakeFiles\CppExercises.dir/objects.a @CMakeFiles\CppExercises.dir\objects1.rsp
+C:\TDM-GCC-64\bin\c++.exe -g -Wl,--whole-archive CMakeFiles\CppExercises.dir/objects.a -Wl,--no-whole-archive -o CppExercises.exe -Wl,--out-implib,libCppExercises.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\CppExercises.dir\linkLibs.rsp
