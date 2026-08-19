@@ -1,0 +1,7 @@
+.agents/
+.cache/
+.vscode/
+.clangd
+
+build/
+*.exe

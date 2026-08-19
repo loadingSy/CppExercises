@@ -1,3 +1,0 @@
-C:/Work Folder/CppExercises/build/CMakeFiles/SimpleCalculator.dir
-C:/Work Folder/CppExercises/build/CMakeFiles/edit_cache.dir
-C:/Work Folder/CppExercises/build/CMakeFiles/rebuild_cache.dir
